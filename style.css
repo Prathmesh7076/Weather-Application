@@ -1,0 +1,33 @@
+/* Custom Background Classes based on Weather Conditions */
+.bg-rainy {
+    background-image: url('https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?q=80&w=1000&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.bg-sunny {
+    background-image: url('https://images.unsplash.com/photo-1604228458988-78c6606f71d5?q=80&w=1000&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.bg-cloudy {
+    background-image: url('https://images.unsplash.com/photo-1534088568595-a066f410cbda?q=80&w=1000&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.bg-snowy {
+    background-image: url('https://images.unsplash.com/photo-1478265409131-1f65c88f965c?q=80&w=1000&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Base application gradient fallback */
+.bg-default {
+    background: linear-gradient(135deg, #e0f2fe 0%, #bfdbfe 100%);
+}
